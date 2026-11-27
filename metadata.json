@@ -1,0 +1,6 @@
+{
+  "name": "My School CBT",
+  "description": "Computer Based Test application for secondary school students across Mathematics, English Language, Basic Science, and Computer Studies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
